@@ -43,7 +43,7 @@ For advanced users who want to integrate JIO and JI2C functionalities into their
 
 ### 🔗 Useful Links
 - [Pibiger Official Website](https://www.pibiger-tech.com/)
-- [Pibiger Documentation Center](https://docs.pibiger-tech.com/)
+- [Pibiger Documentation Center](https://docs.pibiger-tech.com/products/jio-module)
 
 ---
 
@@ -88,4 +88,4 @@ JI2C 模块专为 I2C 通信和 EEPROM 编程设计。
 
 ### 🔗 相关链接
 - [Pibiger 官方网站](https://www.pibiger-tech.com/)
-- [Pibiger 文档中心](https://docs.pibiger-tech.com/)
+- [Pibiger 文档中心](https://docs.pibiger-tech.com/products/jio-module)
